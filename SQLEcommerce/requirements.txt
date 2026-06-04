@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pyodbc
+pydantic
+python-dotenv
+psutil
+faker
+openpyxl
+requests
+
